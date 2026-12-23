@@ -1,0 +1,8 @@
+{
+  "name": "action-guard",
+  "version": "0.1.0",
+  "description": "Asks before meta ads go live, change budget or get deleted, and before gmail sends",
+  "author": {
+    "name": "Tadas Endriukaitis"
+  }
+}

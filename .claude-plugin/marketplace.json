@@ -1,0 +1,14 @@
+{
+  "name": "action-guard",
+  "owner": {
+    "name": "tadasendriukaitis"
+  },
+  "description": "Claude Code mod: asks before Meta ads go live, change budget or get deleted, and before Gmail sends",
+  "plugins": [
+    {
+      "name": "action-guard",
+      "source": "./action-guard",
+      "description": "Asks before meta ads go live, change budget or get deleted, and before gmail sends"
+    }
+  ]
+}
